@@ -1,6 +1,10 @@
 # Credentials and authentication
 credentials.json
 token.pickle
+*.pickle
+ginzei_haim/auth_remote_state.json
+# ffmpeg מקומי
+ginzei_haim/bin/
 
 # Logs
 *.log
@@ -30,3 +34,4 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
+credentials.old.json
